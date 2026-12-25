@@ -10,7 +10,7 @@ params:
 ---
 ## General
 
-```markdown
+```markdown {.wrap}
 ## Communication
 
 - Lead with the answer or outcome; be direct and pragmatic. Match detail to the task, and call out assumptions, tradeoffs, and limitations when they affect a decision.
@@ -36,7 +36,7 @@ params:
 
 ### Windows Specific
 
-```markdown
+```markdown {.wrap}
 ## Local Tooling
 
 - Prefer PowerShell when a PowerShell tool is available or when giving me commands/scripts to run; otherwise use the runtime's native shell tool.
@@ -44,7 +44,7 @@ params:
 
 ### Work Notes
 
-```markdown
+```markdown {.wrap}
 ## Work Notes Reference
 
 My work notes live at `{PATH}` (Obsidian Markdown, read-only by default).
@@ -55,7 +55,7 @@ My work notes live at `{PATH}` (Obsidian Markdown, read-only by default).
 
 ### Project Shortcuts
 
-```markdown
+```markdown {.wrap}
 ## Project Aliases
 
 Most projects are under `{PATH}`:
@@ -73,7 +73,7 @@ Read `SKILL.md` directly from the repo checkout at the start of a matching task;
 
 ### Network Problem
 
-```markdown
+```markdown {.wrap}
 ## Network & Proxy
 
 When network is slow or times out, use local proxy:
