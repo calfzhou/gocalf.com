@@ -240,7 +240,7 @@ hledger close -f 2000.journal \
 
 生成 2000 年的 closing journal 和 2001 年的 opening journal：
 
-```hledger export/2000-closing.journal
+```hledger {file="export/2000-closing.journal"}
 2000-12-31 closing balances  ; clopen:2001
     Assets:Cash                       -48.90 CNY = 0.00 CNY
     Assets:Checking:ICBC           -2,913.60 CNY = 0.00 CNY
@@ -248,7 +248,7 @@ hledger close -f 2000.journal \
     Equity:OpeningClosing:2001
 ```
 
-```hledger export/2001-opening.journal
+```hledger {file="export/2001-opening.journal"}
 2001-01-01 opening balances  ; clopen:2001
     Assets:Cash                       48.90 CNY = 48.90 CNY
     Assets:Checking:ICBC           2,913.60 CNY = 2,913.60 CNY
@@ -258,7 +258,7 @@ hledger close -f 2000.journal \
 
 在 `2001.journal` 开头 include 其 opening journal：
 
-```hledger 2001.journal
+```hledger {file="2001.journal"}
 include share/commodities.journal
 include export/2001-opening.journal
 
@@ -272,7 +272,7 @@ D 1,000.00 CNY
 
 可以创建一个文件，比如叫作 `active.journal`：
 
-```hledger active.journal
+```hledger {file="active.journal"}
 include share/accounts.journal
 include 2001.journal
 ```
@@ -281,7 +281,7 @@ include 2001.journal
 
 如果想把所有年份的 journal 放在一起处理，可以创建一个文件，比如 `all.journal`：
 
-```hledger all.journal
+```hledger {file="all.journal"}
 include share/accounts.journal
 
 include 2000.journal

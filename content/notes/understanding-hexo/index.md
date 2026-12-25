@@ -99,13 +99,13 @@ hexo.extend.tag.register('foo', args => {
 
 如果分开，则：
 
-```js lib/foo.js
+```js {file="lib/foo.js"}
 module.exports = hexo => args => {
   // `hexo` is accessible
 };
 ```
 
-```js index.js
+```js {file="index.js"}
 hexo.extend.tag.register('foo', require("./lib/foo")(hexo));
 ```
 
@@ -153,7 +153,7 @@ this.hexo.execFilterSync('markdown-it:renderer', this.parser, { context: this })
 
 自定义 filter 的例子：
 
-```js lib/foo.js
+```js {file="lib/foo.js"}
 module.exports = function (parser) {
   const { hexo } = this;
   // parser === this.parser

@@ -34,7 +34,7 @@ slug: refactor-site-folders
 
 让 AI 帮忙写了几个脚本来批量处理这些文件，凑活能用。
 
-```python move_markdown_files.py
+```python {file="move_markdown_files.py"}
 import os
 
 def move_and_rename_markdown_files(base_dirs):
@@ -54,7 +54,7 @@ if __name__ == "__main__":
     move_and_rename_markdown_files(base_dirs)
 ```
 
-```python move_assets.py
+```python {file="move_assets.py"}
 import os
 import shutil
 
@@ -80,7 +80,7 @@ if __name__ == "__main__":
     move_assets(base_dirs)
 ```
 
-```python update_markdown_links.py
+```python {file="update_markdown_links.py"}
 import os
 import re
 

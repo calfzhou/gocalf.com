@@ -33,7 +33,7 @@ docker run -d \
 
 > Or `-p 1631:631` if port 631 is already used by local CUPS server.
 
-```yaml docker-compose.yml
+```yaml {file="docker-compose.yml"}
 services:
   cloud-printer:
     container_name: cloud-printer

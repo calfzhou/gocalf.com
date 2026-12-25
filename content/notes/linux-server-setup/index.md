@@ -273,7 +273,7 @@ update-locale LANGUAGE=en_US:en
 
 ### Expand EMMC to Root FS
 
-```bash expand_emmc_rootfs.sh
+```bash {file="expand_emmc_rootfs.sh"}
 #!/bin/bash
 EMMC_ROOT=$(mount -l | grep "on / type" | cut -d ' ' -f 1)
 echo "are you sure resize ${EMMC_ROOT}? (y/n)"

@@ -60,7 +60,7 @@ pip show openai
 
 使用 OpenAI endpoint 和 `OpenAI` class：
 
-```python try_openai.py
+```python {file="try_openai.py"}
 from openai import OpenAI
 
 endpoint = "https://RESOURCE-NAME.openai.azure.com/openai/v1/"
@@ -87,7 +87,7 @@ print(completion.choices[0].message)
 
 使用 Foundry endpoint 和 `AzureOpenAI` class：
 
-```python try_azure_openai.py
+```python {file="try_azure_openai.py"}
 from openai import AzureOpenAI
 
 endpoint = "https://RESOURCE-NAME.services.ai.azure.com/"
