@@ -1,7 +1,7 @@
 ---
 title: AI Preference
 date: 2026-11-11T22:07:17+08:00
-lastmod: 2026-12-25T13:35:26+08:00
+lastmod: 2026-12-25T14:26:15+08:00
 tags:
   - calf
   - it/ai
@@ -78,6 +78,5 @@ Read `SKILL.md` directly from the repo checkout at the start of a matching task;
 
 When network is slow or times out, use local proxy:
 
-```text
-http_proxy=http://127.0.0.1:1081 https_proxy=http://127.0.0.1:1081 all_proxy=socks5://127.0.0.1:1080
+`http_proxy=http://127.0.0.1:1081 https_proxy=http://127.0.0.1:1081 all_proxy=socks5://127.0.0.1:1080`
 ```
